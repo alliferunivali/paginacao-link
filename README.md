@@ -1,5 +1,5 @@
 🚀 Funcionalidades
-- Utilização de listas não ordenadas (<ul> e <li>).
+- Utilização de listas não ordenadas.
 - Design Limpo: Interface minimalista com feedback visual ao passar o rato (hover).
 - CSS Otimizado: Uso de combinadores para evitar redundância de código e bordas duplas.
 
